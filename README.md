@@ -74,6 +74,7 @@ Collection of LeetCode questions solved - Created using [LeetHub-3.0](https://gi
 | [0739-daily-temperatures](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/0739-daily-temperatures/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/0904-fruit-into-baskets/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/0907-sum-of-subarray-minimums/) | Medium |
+| [0931-minimum-falling-path-sum](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/0931-minimum-falling-path-sum/) | Medium |
 | [0946-validate-stack-sequences](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/0946-validate-stack-sequences/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Easy/0977-squares-of-a-sorted-array/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/1004-max-consecutive-ones-iii/) | Medium |
@@ -128,6 +129,7 @@ Collection of LeetCode questions solved - Created using [LeetHub-3.0](https://gi
 | [0509-fibonacci-number](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
 | [0788-rotated-digits](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/0788-rotated-digits/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/0907-sum-of-subarray-minimums/) | Medium |
+| [0931-minimum-falling-path-sum](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/0931-minimum-falling-path-sum/) | Medium |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -420,6 +422,7 @@ Collection of LeetCode questions solved - Created using [LeetHub-3.0](https://gi
 | [0073-set-matrix-zeroes](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/0073-set-matrix-zeroes/) | Medium |
 | [0079-word-search](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/0079-word-search/) | Medium |
 | [0566-reshape-the-matrix](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Easy/0566-reshape-the-matrix/) | Easy |
+| [0931-minimum-falling-path-sum](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/0931-minimum-falling-path-sum/) | Medium |
 | [1572-matrix-diagonal-sum](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Easy/1572-matrix-diagonal-sum/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Easy/1672-richest-customer-wealth/) | Easy |
 ## Prefix Sum
