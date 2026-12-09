@@ -651,6 +651,7 @@ Collection of LeetCode questions solved - Created using [LeetHub-3.0](https://gi
 | [0617-merge-two-binary-trees](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Easy/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Easy/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Easy/0700-search-in-a-binary-search-tree/) | Easy |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Easy/0872-leaf-similar-trees/) | Easy |
 | [0965-univalued-binary-tree](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Easy/0965-univalued-binary-tree/) | Easy |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
@@ -702,6 +703,7 @@ Collection of LeetCode questions solved - Created using [LeetHub-3.0](https://gi
 | [0617-merge-two-binary-trees](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Easy/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Easy/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Easy/0700-search-in-a-binary-search-tree/) | Easy |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Easy/0872-leaf-similar-trees/) | Easy |
 | [0965-univalued-binary-tree](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Easy/0965-univalued-binary-tree/) | Easy |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
@@ -712,6 +714,7 @@ Collection of LeetCode questions solved - Created using [LeetHub-3.0](https://gi
 | [0098-validate-binary-search-tree](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/0098-validate-binary-search-tree/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Easy/0700-search-in-a-binary-search-tree/) | Easy |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Ananya-Si2006/leetcode/tree/main/LeetCode/Medium/0701-insert-into-a-binary-search-tree/) | Medium |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
